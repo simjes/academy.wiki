@@ -66,7 +66,7 @@ Ethernet cables x3                            |      -
 
 **All of the equipment is marked with numbers, only connect the corresponding numbers so that the equipment is not damaged.**
 
-![Marked equipment](./StandardConfig/images/equipment.jpg)
+![Marked equipment](https://raw.githubusercontent.com/simjes/academy/master/StandardConfig/images/equipment.jpg)
 
 ## Setup using Clonezilla
 
@@ -294,14 +294,14 @@ For more information on the DNS setup click [here](http://askubuntu.com/question
 
 
 ## Network
-![Network topology](./StandardConfig/images/network.png)
+![Network topology](https://raw.githubusercontent.com/simjes/academy/master/StandardConfig/images/network.png)
 
 ### Edgerouter PoE configuration
 Detailed information and new firmware can be found [here](https://www.ubnt.com/download/edgemax/edgerouter-poe), this guide use firmware version 1.8.0.
 
 If the router has factory settings: set static IP on your computer, for example IP 192.168.1.100 and Default Gateway 192.168.1.1.  Connect your computer to the eth0 port on the Edgerouter and navigate to 192.168.1.1 in your browser. The username and password are both ‘ubnt’. Update the firmware of the router. If the router is preconfigured with our setup you will need to connect to eth4 to access the router and you do not have to set static IP.
 
-The router configuration and firmware can be imported from `StandardConfig/edgerouter/`. When you import the settings, remember to change the MAC address the static IP address points to, this is the servers MAC address. You can see an example [here](StandardConfig/images/routerscreens/change_hw_addr.png)
+The router configuration and firmware can be imported from `StandardConfig/edgerouter/`. When you import the settings, remember to change the MAC address the static IP address points to, this is the servers MAC address. You can see an example [here](https://raw.githubusercontent.com/simjes/academy/master/StandardConfig/images/routerscreens/change_hw_addr.png)
 
 #### 192.168.1.0/24
   - Set static IP for the server: 192.168.1.2
@@ -316,7 +316,7 @@ The router configuration and firmware can be imported from `StandardConfig/edger
   - Set eth2 to use PoE 48V.
   - Set eth3 to use PoE 24V.
 
-You can find pictures of the settings [here](StandardConfig/images/routerscreens/).
+You can find pictures of the settings [here](https://github.com/simjes/academy/tree/master/StandardConfig/images/routerscreens).
 
 ### Access Point Configuration
 To configure the access points, you need to use the UniFi controller that can be downloaded from [here](https://www.ubnt.com/download/unifi/). When it is installed, plug your computer into the router in port eth4 and start the UniFi controller program. You can import settings from `StandardConfig/unifi/4.8.18.unf`. The settings should be:
@@ -327,7 +327,7 @@ To configure the access points, you need to use the UniFi controller that can be
   - The UniFi Pro (dual band) access point will have static IP 192.168.2.5
   - The UniFi 2.4GHz access point will have static IP 192.168.2.2
 
-You can find pictures of the settings [here](StandardConfig/images/unifiscreens/)
+You can find pictures of the settings [here](https://github.com/simjes/academy/tree/master/StandardConfig/images/unifiscreens)
 
 
 ## Troubleshooting

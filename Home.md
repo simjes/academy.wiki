@@ -85,7 +85,7 @@ This will mostly be explained in pictures. You will need a bootable Clonezilla U
 
 Boot the server from the Clonezilla USB stick, choose default settings and then keyboard layout. Continue following the onscreen instructions or click the picture below for full picture guide.
 
-[![](./StandardConfig/images/clonezilla_setup/1.jpg)](StandardConfig/images/clonezilla_setup/)
+[![](../StandardConfig/images/clonezilla_setup/1.jpg)](../StandardConfig/images/clonezilla_setup/)
 
 ## Setup from scratch
 
